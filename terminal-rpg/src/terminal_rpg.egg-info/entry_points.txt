@@ -1,2 +1,0 @@
-[console_scripts]
-rpg = rpg.main:run_game
